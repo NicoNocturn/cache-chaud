@@ -1,2 +1,8 @@
 tsconfig.json
 .claude-plugin/types/
+
+# Secrets locaux : jamais suivis par git
+.env
+.env.*
+!*.env.example
+*.pem
